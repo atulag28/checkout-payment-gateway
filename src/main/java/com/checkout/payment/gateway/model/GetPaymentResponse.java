@@ -1,0 +1,15 @@
+package com.checkout.payment.gateway.model;
+
+import com.checkout.payment.gateway.enums.PaymentStatus;
+import java.util.UUID;
+
+/** Immutable representation returned when a payment is retrieved by ID. */
+public record GetPaymentResponse(
+    UUID id,
+    PaymentStatus status,
+    int cardNumberLastFour,
+    int expiryMonth,
+    int expiryYear,
+    String currency,
+    int amount
+) { }
